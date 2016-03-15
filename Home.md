@@ -74,3 +74,7 @@ initialize zipcode_locator object with this apikey
     state = "NY"
 
     @object.get_zipcodes_by_locations(city, state, options)
+
+## Run Tests
+
+    rake test
