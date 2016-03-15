@@ -1,5 +1,5 @@
 # zipcode_locator
- 
+
 ### Get Zipcodes and Location info by using ZipCode APIs.
 
 
@@ -25,11 +25,11 @@ initialize zipcode_locator object with this apikey
     optional parameter includes unit and format for the request.
 
     unit can be any of these availble units
-        ****unit   : 'km', 'mile', 'degree', and 'radians'
+        unit   : 'km', 'mile', 'degree', and 'radians'
     and
-        ****format : 'json', 'xml', and 'csv'
+        format : 'json', 'xml', and 'csv'
 
-    ****options = { :unit => "km", :format => "json" }
+    options = { :unit => "km", :format => "json" }
 
 ### Zipcode Distance
 
